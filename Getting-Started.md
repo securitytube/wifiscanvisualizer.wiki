@@ -1,4 +1,4 @@
-# Airodump-NG Scan Visualizer ver 0.1
+## Airodump-NG Scan Visualizer ver 0.1
 
 ## Getting Started:
 
