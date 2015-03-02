@@ -16,7 +16,12 @@
 
 **4) Upload the CSV file to the online portal**
 
+![](http://scanvisualizer.s3.amazonaws.com/upload.PNG)
+
 **5) Click on Visualize**
+
+![](http://scanvisualizer.s3.amazonaws.com/visualize.PNG)
 
 **6) Enjoy!**
 
+![](http://scanvisualizer.s3.amazonaws.com/scanview.PNG)
